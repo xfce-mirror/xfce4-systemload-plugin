@@ -22,7 +22,7 @@ msgstr ""
 
 #: panel-plugin/cpu.cc:55
 msgid "File /proc/stat not found!"
-msgstr "Fails /proc/stat nav atrasts!"
+msgstr "Datne /proc/stat nav atrasta!"
 
 #: panel-plugin/systemload.cc:231
 #, c-format
@@ -158,4 +158,4 @@ msgstr "Uzraudzīt CPU noslodzi, maiņatmiņas izmantojumu, atmiņas patēriņu 
 
 #: panel-plugin/uptime.cc:46
 msgid "File /proc/uptime not found!"
-msgstr "Fails /proc/uptime nav atrasts!"
+msgstr "Datne /proc/uptime nav atrasta!"
