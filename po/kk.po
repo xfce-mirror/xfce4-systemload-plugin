@@ -30,7 +30,7 @@ msgstr "Жүйенің жүктелуі: %ld%%"
 #: panel-plugin/systemload.cc:238
 #, c-format
 msgid "Memory: %ldMB of %ldMB used"
-msgstr "Жады: %ldМБ қолданылуда, %ldMB ішінен"
+msgstr "Жады: %ld МБ қолданылуда (%ld МБ ішінен)"
 
 #: panel-plugin/systemload.cc:245
 #, c-format
@@ -40,7 +40,7 @@ msgstr "Желі: %ld Мбит/с"
 #: panel-plugin/systemload.cc:254
 #, c-format
 msgid "Swap: %ldMB of %ldMB used"
-msgstr "Своп: %ldМБ қолданылуда, %ldMB ішінен"
+msgstr "Своп: %ld МБ қолданылуда (%ld МБ ішінен)"
 
 #: panel-plugin/systemload.cc:256
 msgid "No swap"
@@ -75,11 +75,11 @@ msgstr "Жұмыс уақыты: %s, %s, %s"
 
 #: panel-plugin/systemload.cc:718
 msgid "Label:"
-msgstr "Белгі:"
+msgstr "Жапсырма:"
 
 #: panel-plugin/systemload.cc:728
 msgid "Leave empty to disable the label"
-msgstr "Белгіні сөндіру үшін бос қалдырыңыз"
+msgstr "Жапсырманы сөндіру үшін бос қалдырыңыз"
 
 #: panel-plugin/systemload.cc:730
 msgid "Use percent-formatting to format the time (see help page for details)."
@@ -91,15 +91,15 @@ msgstr "Процессорды бақылау"
 
 #: panel-plugin/systemload.cc:766
 msgid "Memory monitor"
-msgstr "Жады бақылау"
+msgstr "Жады мониторы"
 
 #: panel-plugin/systemload.cc:767
 msgid "Network monitor"
-msgstr "Желі бақылау"
+msgstr "Желі мониторы"
 
 #: panel-plugin/systemload.cc:768
 msgid "Swap monitor"
-msgstr "Swap бақылау"
+msgstr "Своп мониторы"
 
 #: panel-plugin/systemload.cc:769
 msgid "Uptime monitor"
@@ -133,7 +133,7 @@ msgstr "Батареядан жұмыс істеген кездегі жаңар
 
 #: panel-plugin/systemload.cc:844
 msgid "Power-saving interval:"
-msgstr "Қуат үнемдеу кезіндегі аралығы:"
+msgstr "Қуат үнемдеу кезіндегі жаңарту аралығы:"
 
 #: panel-plugin/systemload.cc:851
 msgid "Launched when clicking on the plugin"
@@ -145,11 +145,11 @@ msgstr "Жүйе мониторы:"
 
 #: panel-plugin/systemload.cc:896
 msgid "Monitor CPU load, swap usage and memory footprint"
-msgstr "CPU жүктемесін, swap қолданылуын және жады көлемін бақылау"
+msgstr "Процессор жүктемесін, своп пен жадының қолданылуын бақылау"
 
 #: panel-plugin/systemload.desktop.in:6
 msgid "Monitor CPU load, swap usage, memory footprint and network usage"
-msgstr "CPU жүктемесін, swap қолданылуын, жады көлемін және желі қолданылуын бақылау"
+msgstr "Процессор жүктемесін, своп, жады және желінің қолданылуын бақылау"
 
 #: panel-plugin/uptime.cc:46
 msgid "File /proc/uptime not found!"
