@@ -2,7 +2,7 @@ project(
   'xfce4-systemload-plugin',
   'c',
   'cpp',
-version : '1.4.0-dev',
+version : '1.4.1',
   license : 'BSD-2-Clause',
   meson_version : '>= 0.54.0',
   default_options : ['c_std=gnu11', 'cpp_std=gnu++11', 'buildtype=debugoptimized', 'warning_level=2']
@@ -10,7 +10,7 @@ version : '1.4.0-dev',
 
 project_namespace = 'panel-plugins'
 pkgdatadir = get_option('prefix') / get_option('datadir') / meson.project_name()
-copyright_year = '2025'
+copyright_year = '2026'
 
 cc = meson.get_compiler('c')
 cxx = meson.get_compiler('cpp')

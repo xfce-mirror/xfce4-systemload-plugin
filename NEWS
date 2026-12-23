@@ -1,3 +1,36 @@
+1.4.1 (2026-12-23)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- network: Use an Auto_Max adaptive scale for the network bar
+- Use xfce_panel_gtk_show_about_dialog if available
+- I18n: Update po/LINGUAS list
+- Do not compare gboolean to TRUE or FALSE
+- build: Bump min required versions
+- scan-build: Fix core.uninitialized.UndefReturn
+- scan-build: Fix core.UndefinedBinaryOperatorResult
+- Remove G_GNUC_CONST
+- I18n: Update po/LINGUAS list
+- Read network transfer data from /proc/net/dev
+- Do not use g_intern_static_string
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- README.md: Add uninstall info
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- meson-build: Fix libkvm library linking on FreeBSD
+- Revert "meson-build: Fix libkvm library linking on FreeBSD"
+- Enable custom formatting of the uptime label
+- meson-build: Fix libkvm library linking on FreeBSD
+- Translation Updates:
+  Albanian, Basque, Belarusian, Bulgarian, Catalan, Chinese (China),
+  Chinese (Taiwan), Czech, Danish, Dutch, English (Canada), English
+  (United Kingdom), Estonian, French, Galician, Georgian, German,
+  Greek, Hebrew, Indonesian, Italian, Japanese, Kazakh, Korean, Lao,
+  Latvian, Lithuanian, Malay, Norwegian Bokmål, Occitan (post 1500),
+  Polish, Portuguese, Portuguese (Brazil), Romanian, Russian, Serbian,
+  Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian,
+  Uyghur, Vietnamese
+
 1.4.0 (2025-05-20)
 =====
 Meson has been added as a build system in this release, and the
