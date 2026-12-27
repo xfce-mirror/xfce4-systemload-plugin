@@ -65,6 +65,8 @@ read_netload_libgtop (gulong *bytes)
 
 #endif
 
+#if defined(__linux__) || defined(__FreeBSD_kernel__)
+
 static const char *const PROC_NET_DEV = "/proc/net/dev";
 static const char *const REGEX_PATTERN = ".*:\\s*(\\d+)\\s*\\d+\\s*\\d+\\s*\\d+\\s*\\d+\\s*\\d+\\s*\\d+\\s*\\d+\\s*(\\d+)\\s*";
 
@@ -72,7 +74,7 @@ static gint
 read_netload_proc (gulong *bytes)
 {
     gchar *contents;
-    GError *error;
+    GError *error = NULL;
     GRegex *regex;
     GMatchInfo *match_info;
 
@@ -102,6 +104,16 @@ read_netload_proc (gulong *bytes)
 
     return 0;
 }
+
+#else
+
+static gint
+read_netload_proc (gulong *bytes)
+{
+   return -1;
+}
+
+#endif
 
 gint
 read_netload (gulong *net, gulong *NTotal)
