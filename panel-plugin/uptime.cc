@@ -43,7 +43,7 @@ gulong read_uptime()
 {
     FILE *fd = fopen(PROC_UPTIME, "r");
     if (!fd) {
-        g_warning("%s", _("File /proc/uptime not found!"));
+        g_warning("File /proc/uptime not found!");
         return 0;
     }
 

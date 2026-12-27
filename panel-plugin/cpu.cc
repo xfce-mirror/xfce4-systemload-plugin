@@ -52,7 +52,7 @@ gulong read_cpuload()
 {
     FILE *fd = fopen(PROC_STAT, "r");
     if (!fd) {
-        g_warning("%s", _("File /proc/stat not found!"));
+        g_warning("File /proc/stat not found!");
         return 0;
     }
 
