@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-02-16 12:59+0100\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2013-07-03 19:20+0000\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>, 2021,2025-2026\n"
 "Language-Team: Portuguese (http://app.transifex.com/xfce/xfce-panel-plugins/language/pt/)\n"
@@ -20,10 +20,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: pt\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
-
-#: panel-plugin/cpu.cc:55
-msgid "File /proc/stat not found!"
-msgstr "Ficheiro /proc/stat não encontrado!"
 
 #: panel-plugin/systemload.cc:231
 #, c-format
@@ -149,14 +145,10 @@ msgstr "Inicia ao clicar no plugin"
 msgid "System monitor:"
 msgstr "Monitor de sistema:"
 
-#: panel-plugin/systemload.cc:896
+#: panel-plugin/systemload.cc:900
 msgid "Monitor CPU load, swap usage and memory footprint"
 msgstr "Monitoriza a carga do CPU, utilização da swap e memória"
 
 #: panel-plugin/systemload.desktop.in:6
 msgid "Monitor CPU load, swap usage, memory footprint and network usage"
 msgstr "Monitoriza a carga da CPU, a utilização da memória swap, a pegada de memória e a utilização da rede"
-
-#: panel-plugin/uptime.cc:46
-msgid "File /proc/uptime not found!"
-msgstr "Ficheiro /proc/uptime não encontrado!"
