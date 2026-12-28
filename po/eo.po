@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-02-16 12:59+0100\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2013-07-03 19:20+0000\n"
 "Last-Translator: Robin van der Vliet <info@robinvandervliet.com>, 2016\n"
 "Language-Team: Esperanto (http://app.transifex.com/xfce/xfce-panel-plugins/language/eo/)\n"
@@ -18,10 +18,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: eo\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
-#: panel-plugin/cpu.cc:55
-msgid "File /proc/stat not found!"
-msgstr "La dosiero /proc/stat ne estis trovita!"
 
 #: panel-plugin/systemload.cc:231
 #, c-format
@@ -144,14 +140,10 @@ msgstr "Lanĉata, kiam oni klakas la kromprogramon"
 msgid "System monitor:"
 msgstr "Sistemobservilo:"
 
-#: panel-plugin/systemload.cc:896
+#: panel-plugin/systemload.cc:900
 msgid "Monitor CPU load, swap usage and memory footprint"
 msgstr "Observi CPU-ŝarĝon, uzon de permutejo kaj memoro"
 
 #: panel-plugin/systemload.desktop.in:6
 msgid "Monitor CPU load, swap usage, memory footprint and network usage"
 msgstr "Observi CPU-ŝarĝon, uzon de permutejo, memoro kaj reto"
-
-#: panel-plugin/uptime.cc:46
-msgid "File /proc/uptime not found!"
-msgstr "La dosiero /proc/uptime ne estis trovita!"
