@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-02-16 12:59+0100\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2013-07-03 19:20+0000\n"
 "Last-Translator: Kiril Kirilov <cybercop_montana@abv.bg>, 2014,2016-2017,2021,2025-2026\n"
 "Language-Team: Bulgarian (http://app.transifex.com/xfce/xfce-panel-plugins/language/bg/)\n"
@@ -18,10 +18,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: bg\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
-#: panel-plugin/cpu.cc:55
-msgid "File /proc/stat not found!"
-msgstr "Файлът /proc/stat не е намерен!"
 
 #: panel-plugin/systemload.cc:231
 #, c-format
@@ -144,14 +140,10 @@ msgstr "Стартиране при кликване върху добавкат
 msgid "System monitor:"
 msgstr "Наблюдение на системата:"
 
-#: panel-plugin/systemload.cc:896
+#: panel-plugin/systemload.cc:900
 msgid "Monitor CPU load, swap usage and memory footprint"
 msgstr "Наблюдение на натоварването на ЦП и използването на swap паметта"
 
 #: panel-plugin/systemload.desktop.in:6
 msgid "Monitor CPU load, swap usage, memory footprint and network usage"
 msgstr "Наблюдение на натоварването на процесора, използването на swap, обема на паметта и използването на мрежата"
-
-#: panel-plugin/uptime.cc:46
-msgid "File /proc/uptime not found!"
-msgstr "Файлът /proc/uptime не е намерен!"
