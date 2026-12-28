@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-05-26 00:51+0200\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2013-07-03 19:20+0000\n"
 "Last-Translator: Daniel Muñiz Fontoira <dani@damufo.eu>, 2018-2019,2021\n"
 "Language-Team: Galician (http://app.transifex.com/xfce/xfce-panel-plugins/language/gl/)\n"
@@ -19,135 +19,131 @@ msgstr ""
 "Language: gl\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: panel-plugin/cpu.cc:59
-msgid "File /proc/stat not found!"
-msgstr "Non se atopou o ficheiro /proc/stat!"
-
-#: panel-plugin/systemload.cc:233
+#: panel-plugin/systemload.cc:231
 #, c-format
 msgid "System Load: %ld%%"
 msgstr "Carga do sistema: %ld%%"
 
-#: panel-plugin/systemload.cc:240
+#: panel-plugin/systemload.cc:238
 #, c-format
 msgid "Memory: %ldMB of %ldMB used"
 msgstr "Memoria: %ldMB de %ldMB en uso"
 
-#: panel-plugin/systemload.cc:247
+#: panel-plugin/systemload.cc:245
 #, c-format
 msgid "Network: %ld Mbit/s"
 msgstr "Rede: %ld Mbit/s"
 
-#: panel-plugin/systemload.cc:256
+#: panel-plugin/systemload.cc:254
 #, c-format
 msgid "Swap: %ldMB of %ldMB used"
 msgstr "Espazo de intercambio: %ldMB de %ldMB en uso"
 
-#: panel-plugin/systemload.cc:258
+#: panel-plugin/systemload.cc:256
 msgid "No swap"
 msgstr "Sen espazo de intercambio"
 
 #. Tooltip text
-#: panel-plugin/systemload.cc:284
+#: panel-plugin/systemload.cc:282
 #, c-format
 msgid "%d day"
 msgid_plural "%d days"
 msgstr[0] "%d día"
 msgstr[1] "%d días"
 
-#: panel-plugin/systemload.cc:285
+#: panel-plugin/systemload.cc:283
 #, c-format
 msgid "%d hour"
 msgid_plural "%d hours"
 msgstr[0] "%d hora"
 msgstr[1] "%d horas"
 
-#: panel-plugin/systemload.cc:286
+#: panel-plugin/systemload.cc:284
 #, c-format
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] "%d minuto"
 msgstr[1] "%d minutos"
 
-#: panel-plugin/systemload.cc:288
+#: panel-plugin/systemload.cc:286
 #, c-format
 msgid "Uptime: %s, %s, %s"
 msgstr "Tempo en funcionamento: %s, %s, %s"
 
-#: panel-plugin/systemload.cc:721
+#: panel-plugin/systemload.cc:718
 msgid "Label:"
 msgstr "Etiqueta:"
 
-#: panel-plugin/systemload.cc:731
+#: panel-plugin/systemload.cc:728
 msgid "Leave empty to disable the label"
 msgstr "Deixar baleiro para desactivar a etiqueta"
 
-#: panel-plugin/systemload.cc:733
+#: panel-plugin/systemload.cc:730
 msgid "Use percent-formatting to format the time (see help page for details)."
 msgstr ""
 
-#: panel-plugin/systemload.cc:768
+#: panel-plugin/systemload.cc:765
 msgid "CPU monitor"
 msgstr "Monitor da CPU"
 
-#: panel-plugin/systemload.cc:769
+#: panel-plugin/systemload.cc:766
 msgid "Memory monitor"
 msgstr "Monitor da memoria"
 
-#: panel-plugin/systemload.cc:770
+#: panel-plugin/systemload.cc:767
 msgid "Network monitor"
 msgstr "Monitor da rede"
 
-#: panel-plugin/systemload.cc:771
+#: panel-plugin/systemload.cc:768
 msgid "Swap monitor"
 msgstr "Monitor do espazo de intercambio"
 
-#: panel-plugin/systemload.cc:772
+#: panel-plugin/systemload.cc:769
 msgid "Uptime monitor"
 msgstr "Monitor de tempo en funcionamento"
 
-#: panel-plugin/systemload.cc:784 panel-plugin/systemload.desktop.in:5
+#: panel-plugin/systemload.cc:785 panel-plugin/systemload.desktop.in:5
 msgid "System Load Monitor"
 msgstr "Monitor de carga do sistema"
 
-#: panel-plugin/systemload.cc:787
+#: panel-plugin/systemload.cc:788
 msgid "_Close"
 msgstr "_Pechar"
 
-#: panel-plugin/systemload.cc:788
+#: panel-plugin/systemload.cc:789
 msgid "_Help"
 msgstr "_Axuda"
 
-#: panel-plugin/systemload.cc:806
+#: panel-plugin/systemload.cc:808
 msgid "<b>General</b>"
 msgstr "<b>Xeral</b>"
 
-#: panel-plugin/systemload.cc:825
+#: panel-plugin/systemload.cc:827
 msgid "Update interval:"
 msgstr "Intervalo de actualización:"
 
-#: panel-plugin/systemload.cc:831
+#: panel-plugin/systemload.cc:833
 msgid ""
 "Update interval when running on battery (uses regular update interval if set"
 " to zero)"
 msgstr "Intervalo de actualización cando funciona con batería (usa o intervalo de actualización común se está definido en cero)"
 
-#: panel-plugin/systemload.cc:842
+#: panel-plugin/systemload.cc:844
 msgid "Power-saving interval:"
 msgstr "Intervalo de aforro de enerxía:"
 
-#: panel-plugin/systemload.cc:849
+#: panel-plugin/systemload.cc:851
 msgid "Launched when clicking on the plugin"
 msgstr "Iniciar cando se prema no engadido"
 
-#: panel-plugin/systemload.cc:856
+#: panel-plugin/systemload.cc:858
 msgid "System monitor:"
 msgstr "Monitor de sistema:"
 
-#: panel-plugin/systemload.cc:894 panel-plugin/systemload.desktop.in:6
+#: panel-plugin/systemload.cc:900
 msgid "Monitor CPU load, swap usage and memory footprint"
 msgstr "Monitoriza a carga da CPU, e mailo uso do espazo de intercambio e da memoria"
 
-#: panel-plugin/uptime.cc:50
-msgid "File /proc/uptime not found!"
-msgstr "Non se atopou o ficheiro /proc/uptime!"
+#: panel-plugin/systemload.desktop.in:6
+msgid "Monitor CPU load, swap usage, memory footprint and network usage"
+msgstr ""
