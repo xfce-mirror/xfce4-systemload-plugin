@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-02-16 12:59+0100\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2013-07-03 19:20+0000\n"
 "Last-Translator: Luna Jernberg <droidbittin@gmail.com>, 2025-2026\n"
 "Language-Team: Swedish (http://app.transifex.com/xfce/xfce-panel-plugins/language/sv/)\n"
@@ -21,10 +21,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: sv\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
-#: panel-plugin/cpu.cc:55
-msgid "File /proc/stat not found!"
-msgstr "Filen /proc/stat gick inte att hitta!"
 
 #: panel-plugin/systemload.cc:231
 #, c-format
@@ -147,14 +143,10 @@ msgstr "Startas vid klick på insticksprogrammet"
 msgid "System monitor:"
 msgstr "Systemövervakning:"
 
-#: panel-plugin/systemload.cc:896
+#: panel-plugin/systemload.cc:900
 msgid "Monitor CPU load, swap usage and memory footprint"
 msgstr "Övervaka processorbelastning, användning av växlingsutrymme och minne"
 
 #: panel-plugin/systemload.desktop.in:6
 msgid "Monitor CPU load, swap usage, memory footprint and network usage"
 msgstr "Övervaka CPU-belastning, växlingsutrymme, minnesutrymme och nätverksanvändning"
-
-#: panel-plugin/uptime.cc:46
-msgid "File /proc/uptime not found!"
-msgstr "Filen /proc/uptime hittades inte!"
