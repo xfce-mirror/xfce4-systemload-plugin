@@ -10,25 +10,21 @@
 # 9bd356497422d3b951d73481908ce38a_9594f42 <5107b79d5223bd4fa6f541efbd7ae736_103107>, 2014
 # 9bd356497422d3b951d73481908ce38a_9594f42 <5107b79d5223bd4fa6f541efbd7ae736_103107>, 2014
 # Urien Desterres <urien.desterres@gmail.com>, 2014,2018
-# Wallon Wallon, 2023,2025-2026
+# Wallon <wallon@ik.me>, 2023,2025-2026
 # Yannick Le Guen <leguen.yannick@gmail.com>, 2014,2016-2017,2021
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-02-16 12:59+0100\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2013-07-03 19:20+0000\n"
-"Last-Translator: Wallon Wallon, 2023,2025-2026\n"
+"Last-Translator: Wallon <wallon@ik.me>, 2023,2025-2026\n"
 "Language-Team: French (http://app.transifex.com/xfce/xfce-panel-plugins/language/fr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
-
-#: panel-plugin/cpu.cc:55
-msgid "File /proc/stat not found!"
-msgstr "Fichier /proc/stat non trouvé !"
 
 #: panel-plugin/systemload.cc:231
 #, c-format
@@ -154,14 +150,10 @@ msgstr "Démarré en cliquant sur le greffon"
 msgid "System monitor:"
 msgstr "Moniteur du système :"
 
-#: panel-plugin/systemload.cc:896
+#: panel-plugin/systemload.cc:900
 msgid "Monitor CPU load, swap usage and memory footprint"
 msgstr "Moniteur de la charge du CPU, utilisation du fichier d’échange et de l’empreinte mémoire"
 
 #: panel-plugin/systemload.desktop.in:6
 msgid "Monitor CPU load, swap usage, memory footprint and network usage"
 msgstr "Surveiller la charge du CPU, l’utilisation du swap, l’empreinte mémoire et l’utilisation du réseau"
-
-#: panel-plugin/uptime.cc:46
-msgid "File /proc/uptime not found!"
-msgstr "Fichier /proc/uptime non trouvé !"
