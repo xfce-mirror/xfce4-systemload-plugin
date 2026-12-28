@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-02-16 12:59+0100\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2013-07-03 19:20+0000\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>, 2026\n"
 "Language-Team: Uyghur (http://app.transifex.com/xfce/xfce-panel-plugins/language/ug/)\n"
@@ -17,10 +17,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ug\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
-#: panel-plugin/cpu.cc:55
-msgid "File /proc/stat not found!"
-msgstr "‪/proc/stat ‬ھۆججىتى تېپىلمىدى!"
 
 #: panel-plugin/systemload.cc:231
 #, c-format
@@ -143,14 +139,10 @@ msgstr "قىستۇرما چېكىلگەن قوزغىتىدۇ"
 msgid "System monitor:"
 msgstr "سىستېما كۆزەتكۈچ:"
 
-#: panel-plugin/systemload.cc:896
+#: panel-plugin/systemload.cc:900
 msgid "Monitor CPU load, swap usage and memory footprint"
 msgstr "CPU نىڭ يۈكى، swap ۋە ئەسلەكنى كۆزىتىدۇ"
 
 #: panel-plugin/systemload.desktop.in:6
 msgid "Monitor CPU load, swap usage, memory footprint and network usage"
 msgstr "CPU نىڭ يۈكى، swap نىڭ ئىشلىتىلىشى ۋە ئەسلەك ئىزى ۋە تور ئىشلىتىلىشىنى كۆزىتىدۇ"
-
-#: panel-plugin/uptime.cc:46
-msgid "File /proc/uptime not found!"
-msgstr "ھۆججەت /proc/uptime تېپىلمىدى!"
