@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-02-16 12:59+0100\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
 "PO-Revision-Date: 2013-07-03 19:20+0000\n"
 "Last-Translator: 玉堂白鹤 <yjwork@qq.com>, 2014,2017,2021,2025-2026\n"
 "Language-Team: Chinese (China) (http://app.transifex.com/xfce/xfce-panel-plugins/language/zh_CN/)\n"
@@ -23,10 +23,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-
-#: panel-plugin/cpu.cc:55
-msgid "File /proc/stat not found!"
-msgstr "文件 /proc/stat 未找到！"
 
 #: panel-plugin/systemload.cc:231
 #, c-format
@@ -146,14 +142,10 @@ msgstr "当点击插件时运行"
 msgid "System monitor:"
 msgstr "系统监视器："
 
-#: panel-plugin/systemload.cc:896
+#: panel-plugin/systemload.cc:900
 msgid "Monitor CPU load, swap usage and memory footprint"
 msgstr "监视 CPU 负载、交换分区用量和内存使用踪迹"
 
 #: panel-plugin/systemload.desktop.in:6
 msgid "Monitor CPU load, swap usage, memory footprint and network usage"
 msgstr "监控 CPU 负载、交换分区使用情况、内存占用和网络使用情况"
-
-#: panel-plugin/uptime.cc:46
-msgid "File /proc/uptime not found!"
-msgstr "文件 /proc/uptime 未找到！"
