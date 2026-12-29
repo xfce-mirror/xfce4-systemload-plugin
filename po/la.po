@@ -1,0 +1,147 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-systemload-plugin package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-28 01:01+0100\n"
+"PO-Revision-Date: 2013-07-03 19:20+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-panel-plugins/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: panel-plugin/systemload.cc:231
+#, c-format
+msgid "System Load: %ld%%"
+msgstr "Onus systēmatis: %ld%%"
+
+#: panel-plugin/systemload.cc:238
+#, c-format
+msgid "Memory: %ldMB of %ldMB used"
+msgstr "Memoria adhibita: %ld MB ex %ld MB"
+
+#: panel-plugin/systemload.cc:245
+#, c-format
+msgid "Network: %ld Mbit/s"
+msgstr "Rēte: %ld Mbit/s"
+
+#: panel-plugin/systemload.cc:254
+#, c-format
+msgid "Swap: %ldMB of %ldMB used"
+msgstr "Memoria vicāria adhibita: %ld MB ex %ld MB"
+
+#: panel-plugin/systemload.cc:256
+msgid "No swap"
+msgstr "Nūlla memoria vicāria"
+
+#. Tooltip text
+#: panel-plugin/systemload.cc:282
+#, c-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d diēs"
+msgstr[1] "%d diēs"
+
+#: panel-plugin/systemload.cc:283
+#, c-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d hōra"
+msgstr[1] "%d hōrae"
+
+#: panel-plugin/systemload.cc:284
+#, c-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minūta"
+msgstr[1] "%d minūtae"
+
+#: panel-plugin/systemload.cc:286
+#, c-format
+msgid "Uptime: %s, %s, %s"
+msgstr "Tempus fūnctiōnis: %s, %s, %s"
+
+#: panel-plugin/systemload.cc:718
+msgid "Label:"
+msgstr "Titulus:"
+
+#: panel-plugin/systemload.cc:728
+msgid "Leave empty to disable the label"
+msgstr "Relinque vacuum nē titulus ostendātur"
+
+#: panel-plugin/systemload.cc:730
+msgid "Use percent-formatting to format the time (see help page for details)."
+msgstr "Adhibe cōdicēs quī ā notā % incipiunt ad fōrmam temporis dēfīniendam (plūra in pāginā auxiliī)."
+
+#: panel-plugin/systemload.cc:765
+msgid "CPU monitor"
+msgstr "Īnspectiō CPU"
+
+#: panel-plugin/systemload.cc:766
+msgid "Memory monitor"
+msgstr "Īnspectiō memoriae"
+
+#: panel-plugin/systemload.cc:767
+msgid "Network monitor"
+msgstr "Īnspectiō rētis"
+
+#: panel-plugin/systemload.cc:768
+msgid "Swap monitor"
+msgstr "Īnspectiō memoriae vicāriae"
+
+#: panel-plugin/systemload.cc:769
+msgid "Uptime monitor"
+msgstr "Īnspectiō temporis fūnctiōnis"
+
+#: panel-plugin/systemload.cc:785 panel-plugin/systemload.desktop.in:5
+msgid "System Load Monitor"
+msgstr "Īnspectiō oneris systēmatis"
+
+#: panel-plugin/systemload.cc:788
+msgid "_Close"
+msgstr "_Claude"
+
+#: panel-plugin/systemload.cc:789
+msgid "_Help"
+msgstr "Au_xilium"
+
+#: panel-plugin/systemload.cc:808
+msgid "<b>General</b>"
+msgstr "<b>Generālia</b>"
+
+#: panel-plugin/systemload.cc:827
+msgid "Update interval:"
+msgstr "Intervāllum renovātiōnis:"
+
+#: panel-plugin/systemload.cc:833
+msgid ""
+"Update interval when running on battery (uses regular update interval if set"
+" to zero)"
+msgstr "Intervāllum renovātiōnis cum computātrum pīlā ēlectricā alitur (sī valor 0 est, intervāllum solitum adhibētur)"
+
+#: panel-plugin/systemload.cc:844
+msgid "Power-saving interval:"
+msgstr "Intervāllum ad energiam servandam:"
+
+#: panel-plugin/systemload.cc:851
+msgid "Launched when clicking on the plugin"
+msgstr "Aperītur cum insertum premis"
+
+#: panel-plugin/systemload.cc:858
+msgid "System monitor:"
+msgstr "Īnspectiō systēmatis:"
+
+#: panel-plugin/systemload.cc:900
+msgid "Monitor CPU load, swap usage and memory footprint"
+msgstr "Īnspice onus CPU, ūsum memoriae vicāriae et quantitātem memoriae adhibitae"
+
+#: panel-plugin/systemload.desktop.in:6
+msgid "Monitor CPU load, swap usage, memory footprint and network usage"
+msgstr "Īnspice onus CPU, ūsum memoriae vicāriae, quantitātem memoriae adhibitae et ūsum rētis"
